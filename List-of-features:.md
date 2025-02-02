@@ -6,6 +6,30 @@
 - Get activity data.
 - Get activity image.
 
+# Registered member features:
+
+- Authenticate
+- Unsubscribe
+- Change account email
+- Change password
+- Get own user data
+- Get profile image
+- Set profile image
+- Get own payment info
+- Get all members lichess profiles
+- Get own lichess profile
+- update lichess profile
+- Register lichess profile
+- Request federate
+- Change autoRenew federate state
+- Get own DNI image
+- Update DNI image
+- Send question.
+- Get all activities.
+- Get activity image.
+- Get activity data.
+- Get magazine/s and/or book/s data.
+
 # Special member features:
 
 ## President features:
@@ -65,27 +89,3 @@
 - Delete chess question.
 - Get all questions.
 - Add activity
-
-## Registered member features:
-
-- Authenticate
-- Unsubscribe
-- Change account email
-- Change password
-- Get own user data
-- Get profile image
-- Set profile image
-- Get own payment info
-- Get all members lichess profiles
-- Get own lichess profile
-- update lichess profile
-- Register lichess profile
-- Request federate
-- Change autoRenew federate state
-- Get own DNI image
-- Update DNI image
-- Send question.
-- Get all activities.
-- Get activity image.
-- Get activity data.
-- Get magazine/s and/or book/s data.
